@@ -7,7 +7,7 @@
 
 A responsive, interactive developer profile card that combines modern UI design, 3D animations, dynamic content and practical project experience into a lightweight, single-page web application.
 
-[**Live Demo ↗**](https://siddhi-1105.github.io/interactive-profile-card/) · [**View Source Code ↗**](https://github.com/SIDDHI-1105/interactive-profile-card)
+[**Live Demo ↗**](https://siddhi-1105.github.io/interactive-profile-card/) 
 
 ---
 
